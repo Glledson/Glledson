@@ -113,8 +113,8 @@ repetition into a repeatable command.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Glledson&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=0B1120&title_color=22D3EE&icon_color=A3E635&text_color=94A3B8" alt="Estatísticas do GitHub">
-<img height="165" src="https://streak-stats.demolab.com?user=Glledson&hide_border=true&background=0B1120&ring=22D3EE&fire=A3E635&currStreakNum=34D399&sideNums=94A3B8&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=4A6A90" alt="Sequência de contribuições">
+<img width="495" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Glledson&theme=github_dark" alt="Telemetria do perfil: repositórios, contribuições e calendário">
+<img width="495" src="https://streak-stats.demolab.com?user=Glledson&hide_border=true&background=0B1120&ring=22D3EE&fire=A3E635&currStreakNum=34D399&sideNums=94A3B8&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=4A6A90" alt="Sequência de contribuições">
 
 <img src="assets/ekg.svg" width="880" alt="Sinal de monitoramento">
 
